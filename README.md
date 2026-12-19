@@ -158,20 +158,18 @@ A full-stack platform that helps Indian exporters (manufacturers and traders) wo
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Analytics
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajan314/rajan314/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="Rajan's contribution graph, eaten by a snake" src="https://raw.githubusercontent.com/rajan314/rajan314/output/github-contribution-grid-snake.svg" />
-</picture>
+*Live: refreshed automatically every 6 hours.*
 
-![Rajan's contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=rajan314&theme=github-compact&hide_border=true&area=true)
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Rajan's contributions" width="100%" />
+</p>
 
-![Rajan's GitHub streak](https://streak-stats.demolab.com?user=rajan314&hide_border=true)
-
-![Rajan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rajan314&show_icons=true&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rajan314&layout=compact&hide_border=true)
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Rajan's GitHub stats" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Languages Rajan commits most in" width="49%" />
+</p>
 
 ---
 
